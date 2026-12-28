@@ -68,3 +68,4 @@ section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
 .process li+li::before{content:"→";position:absolute;left:0;top:50%;transform:translate(-50%,-50%);font-size:1.65cqw;color:#71717a}
 .survey div{display:grid;grid-template-columns:29% 30% 7% 34%;align-items:center;font-size:1.16cqw;padding:.72cqw 0;border-bottom:1px solid #ebebeb}
 .survey span:last-child{text-align:right}
+section:has(.lesson) :is(header,footer,.lesson){border:none}
