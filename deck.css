@@ -50,3 +50,13 @@ nav{z-index:2}
 .figures span{font-size:1.16cqw}
 .lesson{display:grid;grid-template-columns:10% 90%;align-items:center;height:31%;border-top:1px solid #ddd;font-size:1.37cqw;line-height:1.4}
 .lesson b{font-variant-numeric:tabular-nums}
+.ram-flow{margin:.55cqw 0 0;border-top:1px solid #ebebeb;padding-top:.55cqw}
+.ram-flow svg{display:block;width:100%;overflow:visible;fill:#171717}
+.ram-flow path{fill:none;stroke:#171717;stroke-width:4}
+.ram-flow .missed{stroke:#929292;stroke-width:3;stroke-dasharray:9 8}
+.ram-flow text{text-anchor:middle;font-size:32px;font-weight:720}
+.ram-flow rect{fill:#f1f1f1}
+.ram-flow .date,.ram-flow .skip{font-size:22px;font-weight:550}
+.ram-flow figcaption{font-size:1.17cqw;line-height:1.35;font-weight:600;text-wrap:balance}
+section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
+.ram-flow svg{width:92%;margin:auto}
