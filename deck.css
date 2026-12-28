@@ -44,3 +44,9 @@ nav{z-index:2}
   .incoming{animation:crossfade 420ms ease-in-out}
 }
 @keyframes crossfade{from{opacity:0}to{opacity:1}}
+.figures{display:flex;margin-top:1.25cqw;border-top:1px solid #aaa;padding-top:.9cqw}
+.figures div{flex:1;display:grid;gap:.3cqw}
+.figures b{font-size:2.25cqw}
+.figures span{font-size:1.16cqw}
+.lesson{display:grid;grid-template-columns:10% 90%;align-items:center;height:31%;border-top:1px solid #ddd;font-size:1.37cqw;line-height:1.4}
+.lesson b{font-variant-numeric:tabular-nums}
