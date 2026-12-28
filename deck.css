@@ -36,3 +36,11 @@ footer{border-top:1px solid #ebebeb}
 
 .rollout p{font-size:1.38cqw;line-height:1.42}
 .rollout p+p{margin-top:.85cqw}
+
+@media (prefers-reduced-motion: no-preference) {
+  section:not([hidden]) { animation: slide-in 220ms ease-out; }
+}
+@keyframes slide-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
