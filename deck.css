@@ -26,3 +26,9 @@ aside{margin-top:1.5cqw;padding-left:1.1cqw;border-left:.16cqw solid #171717;fon
 nav{position:fixed;bottom:1vh;right:1vw;opacity:.65}nav:hover{opacity:1}
 button{font:inherit;font-size:clamp(11px,.7vw,38px);padding:.35em .8em;cursor:pointer;color:white;background:#171717;border:1px solid #71717a}
 section:nth-of-type(5) .row{height:23%}
+.visual .body:has(img){display:flex;justify-content:center;background:white}
+.visual img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+section:has(.zoom) .visual .body{position:absolute;inset:1.2cqw;background:white}
+.visual img.zoom{cursor:zoom-out}
+.visual:has(img){grid-template-rows:11% 16% 65% 8%}
+section:has(img) article{grid-template-rows:11% 16% 65% 8%}
