@@ -6,7 +6,7 @@ body.single{--ratio:1}body.wide{--ratio:2}
 section{container-type:inline-size;width:min(100vw,calc(177.77778vh * var(--ratio)));aspect-ratio:calc(16 * var(--ratio))/9;background:#fff;position:relative}
 article{position:absolute;inset:0 50% 0 0;padding:0 3cqw;display:grid;grid-template-rows:12% 18% 60% 10%;grid-template-columns:100%}
 .visual{inset:0 0 0 50%;background:#fafafa}
-h1,h2{font-size:2.28cqw;line-height:1.18;letter-spacing:-.02em;align-self:center;margin:0;font-weight:720}
+h1,h2{font-size:2.28cqw;line-height:1.18;letter-spacing:-.02em;align-self:start;margin:.46cqw 0 0;font-weight:720}
 p,.big{font-size:1.65cqw;line-height:1.52;margin:0;letter-spacing:-.02em}
 .row{display:grid;grid-template-columns:22% 52% 26%;height:29%;align-items:center;border-bottom:1px solid #ebebeb;font-size:1.25cqw}
 .compare .row{height:22%;grid-template-columns:25% 40% 35%}
@@ -32,4 +32,3 @@ header b{font-size:1.45cqw;color:#171717;letter-spacing:-.02em}
 footer{border-top:1px solid #ebebeb}
 .cover .visual :is(header,footer,header b){color:#ebebeb;border-color:#4d4d4d}
 .history-title{font-size:1.64cqw;line-height:1.25}
-section:has(.history-title) h1, .history-title{align-self:start;margin-top:.46cqw}
