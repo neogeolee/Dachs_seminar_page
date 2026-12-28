@@ -60,3 +60,10 @@ nav{z-index:2}
 .ram-flow figcaption{font-size:1.17cqw;line-height:1.35;font-weight:600;text-wrap:balance}
 section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
 .ram-flow svg{width:92%;margin:auto}
+.process,.survey{border-top:1px solid #ddd;margin:1.1cqw 0 0;padding:0}
+.process{list-style:none;display:flex;padding-top:1.05cqw}
+.process li{flex:1;position:relative;display:grid;justify-items:center;gap:.55cqw;font-size:1.22cqw;font-weight:650}
+.process svg{width:2cqw;height:2cqw;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.process li+li::before{content:"→";position:absolute;left:0;top:50%;transform:translate(-50%,-50%);font-size:1.65cqw;color:#71717a}
+.survey div{display:grid;grid-template-columns:29% 30% 7% 34%;align-items:center;font-size:1.16cqw;padding:.72cqw 0;border-bottom:1px solid #ebebeb}
+.survey span:last-child{text-align:right}
