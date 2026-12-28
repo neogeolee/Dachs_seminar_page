@@ -31,3 +31,5 @@ header{border-bottom:1px solid #ebebeb;justify-content:space-between}
 header b{font-size:1.45cqw;color:#171717;letter-spacing:-.02em}
 footer{border-top:1px solid #ebebeb}
 .cover .visual :is(header,footer,header b){color:#ebebeb;border-color:#4d4d4d}
+.history-title{font-size:1.64cqw;line-height:1.25}
+section:has(.history-title) h1, .history-title{align-self:start;margin-top:.46cqw}
