@@ -69,3 +69,9 @@ section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
 .survey div{display:grid;grid-template-columns:29% 30% 7% 34%;align-items:center;font-size:1.16cqw;padding:.72cqw 0;border-bottom:1px solid #ebebeb}
 .survey span:last-child{text-align:right}
 .rollout :is(.row,footer),section:has(.lesson) :is(footer,.lesson){border:none}
+.intro article{grid-template-rows:12% 14% 64% 10%}
+.intro .body{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:1cqw}
+.intro p{text-wrap:balance;font-size:1.27cqw;line-height:1.45}
+.intro .visual p{font-size:1.06cqw;line-height:1.36}
+.intro strong{font-size:1.18cqw}
+.intro p+strong{margin-top:.42cqw}
