@@ -1,6 +1,8 @@
+@font-face{font-family:NanumSquareOTF_ac;src:url(NanumSquareOTF_acR.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:NanumSquareOTF_ac;src:url(NanumSquareOTF_acB.otf) format("opentype");font-weight:700;font-display:swap}
 @font-face{font-family:Pretendard;src:url(PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box}
-body{--ratio:1;margin:0;height:100vh;display:grid;place-items:center;background:#171717;color:#171717;font-family:Pretendard,sans-serif;letter-spacing:-.02em;word-break:keep-all}
+body{--ratio:1;margin:0;height:100vh;display:grid;place-items:center;background:#171717;color:#171717;font-family:NanumSquareOTF_ac,Pretendard,sans-serif;letter-spacing:-.02em;word-break:keep-all}
 @media(min-aspect-ratio:5/2){body{--ratio:2}}
 body.single{--ratio:1}body.wide{--ratio:2}
 section{container-type:inline-size;width:min(100vw,calc(177.77778vh * var(--ratio)));aspect-ratio:calc(16 * var(--ratio))/9;background:#fff;position:relative}
@@ -72,9 +74,17 @@ section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
 .intro .body{display:grid;grid-template-rows:repeat(3,1fr);align-items:start}
 .intro p{text-wrap:wrap;line-height:1.16}
 .unit{white-space:nowrap}
-.standard p,.standard .description{letter-spacing:-.04em}
+
 .standard article:first-child{padding-right:1.55cqw}.standard .process{margin-right:1.45cqw}
 .rollout .body{display:grid;grid-template-rows:repeat(3,1fr)}
 .rollout .row{height:auto;align-items:start;font-size:1.38cqw;line-height:1.42}
 :is(.windows,.agent):not(:has(.zoom)) .visual .body{background:transparent;padding-top:.35cqw}
 :is(.windows,.agent) img:not(.zoom){object-position:center top}
+
+section,section *{letter-spacing:-.02em}
+section,header,footer,.row span,.process li+li::before{color:#494949}
+h1,h2,strong,b,.process li,.row span:first-child{color:#111}
+.cover .visual h2{color:white}
+.ram-flow text{fill:#111}
+.ram-flow :is(.date,.skip){fill:#494949;font-weight:400}
+.standard .description{margin-right:-1.45cqw}
