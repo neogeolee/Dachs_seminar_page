@@ -70,8 +70,10 @@ section:has(.ram-flow) article{grid-template-rows:12% 15% 63% 10%}
 .survey span:last-child{text-align:right}
 .rollout :is(.row,footer),section:has(.lesson) :is(footer,.lesson){border:none}
 .intro article{grid-template-rows:12% 14% 64% 10%}
-.intro .body{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:1cqw}
-.intro p{text-wrap:balance;font-size:1.27cqw;line-height:1.45}
-.intro .visual p{font-size:1.06cqw;line-height:1.36}
-.intro strong{font-size:1.18cqw}
-.intro p+strong{margin-top:.42cqw}
+.intro .body{display:flex;flex-direction:column;justify-content:space-between}
+.intro p{text-wrap:balance;line-height:1.32}
+.intro .effect:not([hidden]){display:flex;flex-direction:column;justify-content:space-between;height:100%}
+.intro strong{font-size:1.65cqw}
+@media(prefers-reduced-motion:no-preference){
+  .intro .effect:not([hidden]){animation:crossfade 320ms ease-in-out}
+}
