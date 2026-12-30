@@ -88,3 +88,16 @@ h1,h2,strong,b,.process li,.row span:first-child{color:#111}
 .ram-flow text{fill:#111}
 .ram-flow :is(.date,.skip){fill:#494949;font-weight:400}
 .standard .description{margin-right:-1.45cqw}
+
+/* Keep the original 32:9 canvas and clip it to one 16:9 monitor. */
+.stage{display:grid;place-items:center}
+body:is([data-side="left"],[data-side="right"]) .stage{
+  width:min(100vw,177.77777778vh);aspect-ratio:16/9;
+  overflow:hidden;grid-template-columns:100%;grid-template-rows:100%;
+}
+body[data-side]:not([data-side=""]) section{
+  width:200%;aspect-ratio:32/9;justify-self:start;
+}
+body[data-side="right"] section{left:-100%}
+body[data-side="left"] .visual,body[data-side="right"] article:first-child{visibility:hidden}
+button:focus-visible{outline:2px solid white}
